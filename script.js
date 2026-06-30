@@ -8,6 +8,15 @@ const questions = [
             {text:"Elephant",correct:false},
         ]
     },
+     {
+        question:"Which is the largest Ocean in the world?",
+        answers:[
+            {text:"Pacific Ocean",correct:true},
+            {text:"Atlantic Ocean",correct:false},
+            {text:"Indian Ocean",correct:false},
+            {text:"Artic Ocean",correct:false},
+        ]
+    },
     {
         question:"Which is the smallest continent in the world?",
         answers:[

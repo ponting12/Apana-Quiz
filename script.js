@@ -22,7 +22,7 @@ const questions = [
         answers:[
             {text:"Australia",correct:true},
             {text:"Asia",correct:false},
-            {text:"Africa",correct:false},
+            {text:"India",correct:false},
             {text:"Arctic",correct:false},
         ]
     },
@@ -37,8 +37,8 @@ const questions = [
     },
     {question:"Which is the largest country  in the world in term of population ?",
         answers:[
-            {text:"India",correct:true},
-            {text:"Blue whale",correct:false},
+            {text:"India",correct:false},
+            {text:"China",correct:true},
             {text:"Africa",correct:false},
             {text:"Pakistan",correct:false},
         ]},

@@ -46,7 +46,7 @@ const questions = [
             question:"Which language runs in a web browser?",
         answers:[
             { text: "Java", correct: false },
-            { text: "C++", correct: false },
+            { text: "js", correct: false },
             { text: "JavaScript", correct: true },
             { text: "Python", correct: false }
         ]
